@@ -60,3 +60,5 @@ More useful for the pattern
 1492. The kth Factor of n ⭐⭐⭐⭐
 → Enumerate factors using the √n observation.
 728. Self Dividing Numbers ⭐⭐
+
+
